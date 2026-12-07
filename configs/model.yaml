@@ -1,0 +1,18 @@
+model:
+  kind: probabilistic
+  backbone: resnet50
+  pretrained: true
+  frozen_stages: 0
+  freeze_bn: true
+  dimension: 256
+  heads: 4
+  decoder_layers: 2
+  queries: 10
+  points: 20
+  sampling_points: 8
+  feature_levels: 3
+  checkpointing: false
+  min_scale: 0.001
+  coordinate_scale: [20.0, 100.0, 10.0]
+  coordinate_offset: [0.0, 0.0, 0.0]
+  forward_range: [3.0, 103.0]

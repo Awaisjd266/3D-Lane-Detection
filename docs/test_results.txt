@@ -1,0 +1,57 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Javed\Documents\ChatGPT\7-12-2026\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Javed\Documents\ChatGPT\7-12-2026\RiskCalibrated-3DLane
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 38 items
+
+tests/test_calibration.py::test_quantile_finite_and_infinite PASSED      [  2%]
+tests/test_calibration.py::test_sequence_maximum_and_groups PASSED       [  5%]
+tests/test_calibration.py::test_intervals_and_selective_no_visible PASSED [  7%]
+tests/test_calibration.py::test_residual_matches_interval_exactly PASSED [ 10%]
+tests/test_calibration.py::test_synthetic_exchangeable_coverage PASSED   [ 13%]
+tests/test_checkpoint.py::test_reproducibility_checkpoint PASSED         [ 15%]
+tests/test_dataset.py::test_annotation_coordinate_frames PASSED          [ 18%]
+tests/test_dataset.py::test_apollo_height_pitch_and_inverse PASSED       [ 21%]
+tests/test_dataset.py::test_resize_intrinsic_projection PASSED           [ 23%]
+tests/test_dataset.py::test_visibility_no_gap_bridging_or_nan PASSED     [ 26%]
+tests/test_dataset.py::test_horizontal_projection_consistency PASSED     [ 28%]
+tests/test_dataset.py::test_real_reader_fixture PASSED                   [ 31%]
+tests/test_exports.py::test_unbounded_archive_and_official_axes PASSED   [ 34%]
+tests/test_losses.py::test_laplace_mask_and_gradient PASSED              [ 36%]
+tests/test_losses.py::test_small_scale_is_finite PASSED                  [ 39%]
+tests/test_losses.py::test_full_loss_backward PASSED                     [ 42%]
+tests/test_losses.py::test_empty_targets_and_optional_supervision PASSED [ 44%]
+tests/test_matching.py::test_hungarian_permutation PASSED                [ 47%]
+tests/test_metrics.py::test_risk_ties_and_geometry_metrics PASSED        [ 50%]
+tests/test_metrics.py::test_statistics_sequence_units PASSED             [ 52%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[fog] PASSED [ 55%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[night] PASSED [ 57%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[brightness] PASSED [ 60%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[blur] PASSED [ 63%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[noise] PASSED [ 65%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[compression] PASSED [ 68%]
+tests/test_metrics.py::test_corruption_preserves_shapes_finite[occlusion] PASSED [ 71%]
+tests/test_model.py::test_model_output_and_rgb_gradient[deterministic-resnet34] PASSED [ 73%]
+tests/test_model.py::test_model_output_and_rgb_gradient[deterministic-resnet50] PASSED [ 76%]
+tests/test_model.py::test_model_output_and_rgb_gradient[probabilistic-resnet34] PASSED [ 78%]
+tests/test_model.py::test_model_output_and_rgb_gradient[probabilistic-resnet50] PASSED [ 81%]
+tests/test_model.py::test_freezing_and_checkpointing PASSED              [ 84%]
+tests/test_optional_losses.py::test_projection_supervision_and_smoothness_gradients PASSED [ 86%]
+tests/test_pipeline.py::test_end_to_end_cpu_training_validation_calibration_inference PASSED [ 89%]
+tests/test_pipeline.py::test_deterministic_training_and_epoch_resume PASSED [ 92%]
+tests/test_preparation.py::test_index_real_file_layout_and_count_pairs PASSED [ 94%]
+tests/test_pretraining_2d.py::test_culane_tusimple_and_bdd_formats PASSED [ 97%]
+tests/test_splits.py::test_split_integrity PASSED                        [100%]
+
+============================= slowest 8 durations =============================
+4.97s call     tests/test_pipeline.py::test_end_to_end_cpu_training_validation_calibration_inference
+2.09s call     tests/test_pipeline.py::test_deterministic_training_and_epoch_resume
+0.74s call     tests/test_checkpoint.py::test_reproducibility_checkpoint
+0.63s call     tests/test_metrics.py::test_statistics_sequence_units
+0.47s call     tests/test_model.py::test_model_output_and_rgb_gradient[probabilistic-resnet50]
+0.41s call     tests/test_model.py::test_model_output_and_rgb_gradient[deterministic-resnet50]
+0.37s call     tests/test_losses.py::test_full_loss_backward
+0.36s call     tests/test_losses.py::test_empty_targets_and_optional_supervision
+============================= 38 passed in 15.43s =============================

@@ -1,0 +1,25 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "ram_bytes": 68458729472,
+  "storage_free_bytes": 205577379840,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.4",
+    "pytest": "9.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "nvidia_smi": "Mon Dec  7 10:33:30 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 573.91                 Driver Version: 573.91         CUDA Version: 12.8     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  Quadro P620                  WDDM  |   00000000:01:00.0 Off |                  N/A |\n| N/A   49C    P8            N/A  /   10W |       0MiB /   4096MiB |      1%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+  "gpu_probe_error": null,
+  "pytorch_cuda": {
+    "available": false,
+    "torch_cuda_version": null,
+    "devices": []
+  },
+  "rtx3090_present": false,
+  "project_data_directory_present": false
+}

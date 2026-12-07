@@ -1,0 +1,57 @@
+{
+  "purpose": "Default configuration software forward check only; untrained weights, artificial image, CPU",
+  "image_shape": [
+    1,
+    3,
+    720,
+    960
+  ],
+  "output_shapes": {
+    "mu_normalized": [
+      1,
+      10,
+      20,
+      3
+    ],
+    "visibility_logits": [
+      1,
+      10,
+      20
+    ],
+    "existence_logits": [
+      1,
+      10
+    ],
+    "b_normalized": [
+      1,
+      10,
+      20,
+      3
+    ],
+    "mu": [
+      1,
+      10,
+      20,
+      3
+    ],
+    "b": [
+      1,
+      10,
+      20,
+      3
+    ],
+    "existence": [
+      1,
+      10
+    ],
+    "visibility": [
+      1,
+      10,
+      20
+    ]
+  },
+  "parameters": 28462620,
+  "all_outputs_finite": true,
+  "positive_scales": true,
+  "training_performed": false
+}

@@ -1,0 +1,15 @@
+{
+  "purpose": "SYNTHETIC SOFTWARE VERIFICATION ONLY; NO RESEARCH PERFORMANCE CLAIMS",
+  "training": "one epoch, 3 fixtures, 2 optimizer updates including incomplete accumulation group",
+  "validation": "passed",
+  "calibration": "passed; tiny-n unbounded intervals retained",
+  "single_image_inference": "passed",
+  "evaluation": "passed",
+  "seconds": 5.8387558000395074,
+  "device": "CPU",
+  "resolution": [
+    64,
+    96
+  ],
+  "full_dataset_training": false
+}

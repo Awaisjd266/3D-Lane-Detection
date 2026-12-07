@@ -1,0 +1,10 @@
+include: [openlane.yaml]
+dataset:
+  name: once
+  image_root: data/once/data
+  annotation_root: data/once/ONCE_3DLanes
+  official_train: train
+  official_eval: val
+  train_list: data/once/ONCE_3DLanes/list/train.txt
+  eval_list: data/once/ONCE_3DLanes/list/val.txt
+  manifests: data/splits/once

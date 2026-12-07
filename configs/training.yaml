@@ -1,0 +1,35 @@
+training:
+  epochs: 24
+  micro_batch: 2
+  effective_batch: 32
+  learning_rate: 0.0002
+  weight_decay: 0.01
+  warmup_updates: 500
+  amp: true
+  gradient_clip: 1.0
+  workers: 0
+  device: auto
+  early_stopping_patience: 0
+  checkpoint_every: 1
+  output: outputs/run
+loss:
+  classification: 1.0
+  geometry: 1.0
+  visibility: 1.0
+  l1: 0.0
+  projection: 0.0
+  smoothness: 0.0
+matching:
+  classification: 1.0
+  geometry: 5.0
+  visibility: 1.0
+evaluation:
+  existence_threshold: 0.5
+  visibility_threshold: 0.5
+  match_distance_m: 1.5
+  max_width_m: 3.0
+calibration:
+  alphas: [0.1, 0.05, 0.01]
+  epsilon: 0.00000001
+  min_scenario_sequences: 30
+  scope: sequence

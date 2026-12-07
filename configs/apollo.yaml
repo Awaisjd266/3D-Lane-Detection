@@ -1,0 +1,12 @@
+include: [openlane.yaml]
+dataset:
+  name: apollo
+  image_root: data/apollo
+  annotation_root: data/apollo
+  official_train: standard/train.json
+  official_eval: standard/test.json
+  train_list: null
+  eval_list: null
+  manifests: data/splits/apollo
+  sequence_map: data/apollo/sequence_map.json
+  intrinsic: [[2015.0, 0.0, 960.0], [0.0, 2015.0, 540.0], [0.0, 0.0, 1.0]]
